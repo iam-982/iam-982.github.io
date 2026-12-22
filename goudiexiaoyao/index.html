@@ -1,0 +1,996 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>狗爹小姚视频_宠物萌宠短视频合集_养狗日常必看</title>
+<meta name="description" content="狗爹小姚视频官方站点，聚焦狗狗日常记录、训养经验与萌宠短片，观看狗爹小姚视频合集、热门片段与最新更新，了解养狗生活的真实细节。">
+<meta name="keywords" content="狗爹小姚视频,宠物短视频,狗狗日常,养狗经验,萌宠合集">
+<meta name="theme-color" content="#1d5b6f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1d5b6f;
+  --brand-deep:#123c4a;
+  --brand-light:#2f8fa6;
+  --accent:#e07a3f;
+  --accent-soft:#f6c08a;
+  --bg:#f4f8f9;
+  --surface:#ffffff;
+  --line:#dce7ea;
+  --text:#1c2b30;
+  --muted:#5b7178;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,60,74,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.65rem;height:.65rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--accent-soft));
+  display:inline-block;flex:none;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;font-size:.95rem;
+  color:var(--text);transition:background .2s,color .2s;
+}
+.site-nav a:hover{background:#e8f2f5;color:var(--brand-deep)}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+.header-actions{display:flex;align-items:center;gap:.6rem}
+.search-box{
+  display:flex;align-items:center;background:#eef5f7;border:1px solid var(--line);
+  border-radius:999px;padding:.25rem .5rem .25rem .85rem;
+}
+.search-box input{
+  border:0;background:transparent;font-size:.9rem;color:var(--text);
+  width:11rem;padding:.3rem 0;font-family:inherit;
+}
+.search-box input::placeholder{color:#8fa7ae}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .8rem;font-size:.85rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-deep)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 80% -10%,rgba(47,143,166,.35),transparent 60%),
+             linear-gradient(150deg,var(--brand-deep) 0%,var(--brand) 55%,#226c7e 100%);
+  color:#fff;
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:4.2rem 1.2rem 4.6rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.14em;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3.1rem);margin-bottom:.6rem;font-weight:800}
+.hero h1 span{color:var(--accent-soft)}
+.hero p.lead{font-size:1.05rem;color:#dbeef3;max-width:34rem;margin:0 0 1.6rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,122,63,.35)}
+.btn-primary:hover{background:#cf6a30;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.22);background:#0f2f39;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.9rem;
+  max-width:30rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);
+  border-radius:12px;padding:.7rem .85rem;
+}
+.hero-stats strong{display:block;font-size:1.25rem;color:var(--accent-soft)}
+.hero-stats span{font-size:.8rem;color:#c7e2e9}
+
+/* sections */
+.section{max-width:var(--maxw);margin:0 auto;padding:3.6rem 1.2rem}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2.05rem);color:var(--brand-deep)}
+.section-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--accent),var(--accent-soft));margin-top:.6rem;
+}
+.section-head p{color:var(--muted);margin:.7rem 0 0}
+.alt-bg{background:#eaf3f5;border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:none}
+.alt-bg > .inner{max-width:var(--maxw);margin:0 auto;padding:3.6rem 1.2rem}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.about-text p{color:#33484f}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.about-list li{
+  display:flex;gap:.7rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.75rem .95rem;font-size:.95rem;
+}
+.about-list .mark{
+  flex:none;width:1.5rem;height:1.5rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-size:.78rem;margin-top:.1rem;
+}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;
+  font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip.selected{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* video cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.6rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card-media{position:relative;overflow:hidden;background:#0f2f39}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,60,74,.86);color:#fff;
+  font-size:.75rem;padding:.2rem .65rem;border-radius:999px;letter-spacing:.04em;
+}
+.duration{
+  position:absolute;bottom:.7rem;right:.7rem;background:rgba(0,0,0,.68);color:#fff;
+  font-size:.75rem;padding:.15rem .5rem;border-radius:6px;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.08rem;margin:0;color:var(--brand-deep)}
+.card-body p{margin:0;font-size:.92rem;color:var(--muted);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.35rem;font-size:.84rem;color:#7a9098}
+.card-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;padding:0 1.1rem 1.1rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.34rem .8rem;font-size:.83rem;
+  color:var(--muted);cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-light);color:var(--brand)}
+.icon-btn.liked{background:#fdece2;border-color:var(--accent);color:#b1541c}
+.icon-btn.saved{background:#e6f2f6;border-color:var(--brand-light);color:var(--brand-deep)}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* timeline / news */
+.timeline{display:grid;gap:1.1rem}
+.timeline-item{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand-light);
+  border-radius:12px;padding:1.05rem 1.2rem;transition:box-shadow .2s,transform .2s;
+}
+.timeline-item:hover{box-shadow:var(--shadow);transform:translateX(4px)}
+.timeline-item time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.03em}
+.timeline-item h3{font-size:1.05rem;margin:.3rem 0 .35rem;color:var(--brand-deep)}
+.timeline-item p{margin:0;font-size:.94rem;color:#3d5259}
+
+/* guide grid */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem}
+.guide{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.guide:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.guide .num{
+  font-size:.78rem;font-weight:800;letter-spacing:.12em;color:var(--accent);
+}
+.guide h3{font-size:1.1rem;margin:.4rem 0 .5rem;color:var(--brand-deep)}
+.guide p{margin:0;font-size:.93rem;color:var(--muted)}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:54rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand-light)}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--brand-deep);
+  padding:.85rem 0;font-size:1rem;list-style:none;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:0 0 1rem;font-size:.94rem;color:#3d5259}
+
+/* comment */
+.comments{max-width:54rem}
+.comment-form{
+  display:grid;gap:.7rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem;margin-bottom:1.2rem;
+}
+.comment-form input,.comment-form textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .85rem;
+  font-family:inherit;font-size:.94rem;color:var(--text);background:#fbfdfe;
+}
+.comment-form textarea{min-height:5.5rem;resize:vertical}
+.comment-form input:focus,.comment-form textarea:focus{outline:2px solid var(--brand-light);border-color:var(--brand-light)}
+.comment-list{display:grid;gap:.9rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.95rem 1.1rem;
+}
+.comment .who{font-weight:700;color:var(--brand-deep);font-size:.94rem}
+.comment .when{font-size:.8rem;color:#8ba0a7;margin-left:.5rem}
+.comment p{margin:.4rem 0 0;font-size:.93rem;color:#3d5259}
+
+/* footer */
+.site-footer{
+  background:var(--brand-deep);color:#cfe4ea;margin-top:1rem;
+}
+.footer-inner{
+  max-width:var(--maxw);margin:0 auto;padding:3rem 1.2rem 1.6rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer p{font-size:.9rem;color:#a9c8d1;margin:0 0 .9rem}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.footer-links a{color:#b6d3db;font-size:.9rem}
+.footer-links a:hover{color:var(--accent-soft)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);
+  padding:1.1rem 1.2rem;text-align:center;font-size:.83rem;color:#8fb2bc;
+}
+
+/* toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;
+  border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;
+  cursor:pointer;box-shadow:0 8px 20px rgba(18,60,74,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 1.2rem 3.4rem}
+  .hero-figure{order:-1}
+  .about-grid{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+  .search-box input{width:9rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .site-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(18,60,74,.12);
+    display:none;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:0;padding:.5rem .8rem}
+  .site-nav a{padding:.7rem .8rem;border-radius:8px}
+  .header-inner{flex-wrap:wrap}
+  .header-actions{width:100%;order:3}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .section,.alt-bg > .inner{padding:2.6rem 1rem}
+  .footer-inner{grid-template-columns:1fr;padding:2.4rem 1rem 1.2rem}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.75rem}
+  .hero-stats{grid-template-columns:1fr}
+  .btn{padding:.65rem 1.1rem;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="狗爹小姚视频 首页">
+      <span class="dot" aria-hidden="true"></span>狗爹小姚视频
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">关于栏目</a></li>
+        <li><a href="#videos">视频合集</a></li>
+        <li><a href="#news">动态更新</a></li>
+        <li><a href="#guide">养狗经验</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#chat">观众留言</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="search-box" role="search">
+        <label for="siteSearch" class="skip">搜索视频</label>
+        <input id="siteSearch" type="search" placeholder="搜索视频标题或标签" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">宠物纪实 · 长期更新</span>
+        <h1>狗爹小姚视频，记录<span>一只狗的四季日常</span></h1>
+        <p class="lead">
+          狗爹小姚视频是以家常镜头呈现狗狗生活细节的短视频栏目。这里没有刻意的摆拍，只有喂食、遛弯、训练、洗漱与陪玩这些真实的片段。每一支狗爹小姚视频都来自固定机位的日常拍摄，用连续的时间线记录狗狗的情绪变化、行为习惯以及与家人之间的相处节奏，便于新老观众对照观看。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#videos">观看视频合集</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享本页</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>268</strong><span>已发布视频</span></div>
+          <div><strong>4 年</strong><span>连续拍摄周期</span></div>
+          <div><strong>12</strong><span>固定生活场景</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=1200&q=70" alt="狗爹小姚视频频道主画面：一只浅黄色狗狗在草地上抬头望向镜头，背景是午后的树影" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="intro">
+    <div class="section-head">
+      <h2>狗爹小姚视频是什么</h2>
+      <p>一个以长期观察为核心的狗狗生活影像栏目，用连续镜头代替一次性剧情。</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          狗爹小姚视频的起点很简单：记录一只名叫“小姚”的中华田园犬从幼犬到成犬的完整成长过程。栏目坚持同机位、同时间、同流程的拍摄方式，让观众能够直观比较不同月份里狗狗的体型、毛色、食量与精神状态的差异。相比强调反转的短剧，狗爹小姚视频更看重生活的连续性与细节的可信度。
+        </p>
+        <p>
+          目前栏目分为早间喂食、午后训练、傍晚遛弯与夜间护理四条主线，每条主线都保持独立的更新节奏。观众可以按兴趣从任意一条主线进入，也可以按时间顺序回看完整记录。狗爹小姚视频的每一集都标注拍摄季节与环境温度，方便养狗家庭判断哪些做法适合自己所在地区的气候条件。
+        </p>
+        <ul class="about-list">
+          <li><span class="mark" aria-hidden="true">1</span><span><strong>固定机位：</strong>减少镜头干扰，让狗狗保持自然行为。</span></li>
+          <li><span class="mark" aria-hidden="true">2</span><span><strong>完整流程：</strong>剪掉重复等待，保留动作前后的因果关系。</span></li>
+          <li><span class="mark" aria-hidden="true">3</span><span><strong>真实反馈：</strong>不回避训练失败与情绪波动的片段。</span></li>
+          <li><span class="mark" aria-hidden="true">4</span><span><strong>时长克制：</strong>单集控制在两分半以内，信息密度优先。</span></li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=1000&q=70" alt="狗爹小姚视频拍摄幕后：主人手持设备蹲在客厅角落记录狗狗进食的瞬间" width="1000" height="688" loading="lazy">
+    </div>
+  </section>
+
+  <section class="alt-bg" id="videos">
+    <div class="inner">
+      <div class="section-head">
+        <h2>狗爹小姚视频热门合集</h2>
+        <p>按主题筛选，或直接在右上角搜索框中输入关键词查找具体片段。</p>
+      </div>
+
+      <div class="chips" id="chips" role="group" aria-label="视频标签筛选">
+        <button class="chip selected" type="button" data-tag="all">全部</button>
+        <button class="chip" type="button" data-tag="喂食">喂食</button>
+        <button class="chip" type="button" data-tag="训练">训练</button>
+        <button class="chip" type="button" data-tag="遛弯">遛弯</button>
+        <button class="chip" type="button" data-tag="护理">护理</button>
+        <button class="chip" type="button" data-tag="互动">互动</button>
+      </div>
+
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-tag="喂食" data-title="清晨定量喂食全过程">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=800&q=70" alt="狗爹小姚视频清晨喂食片段：不锈钢碗中放着定量狗粮，狗狗安静等待口令" loading="lazy" width="800" height="500">
+            <span class="badge">喂食</span><span class="duration">02:14</span>
+          </div>
+          <div class="card-body">
+            <h3>清晨定量喂食全过程</h3>
+            <p>从称量到落碗，完整呈现一份成年犬早餐的准备步骤与等待口令的练习。</p>
+            <div class="card-meta"><span>春季 · 18℃</span><span>第 241 集</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-count="1286">♥ 点赞 <span class="num">1286</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="#videos">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="训练" data-title="十分钟随行训练记录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=70" alt="狗爹小姚视频训练片段：狗狗在小区步道上跟随主人慢跑，牵引绳保持松弛" loading="lazy" width="800" height="500">
+            <span class="badge">训练</span><span class="duration">02:31</span>
+          </div>
+          <div class="card-body">
+            <h3>十分钟随行训练记录</h3>
+            <p>用短距离往返与节奏变化，纠正拉扯牵引绳的习惯，课后给出家庭复练建议。</p>
+            <div class="card-meta"><span>秋季 · 22℃</span><span>第 258 集</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-count="957">♥ 点赞 <span class="num">957</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="#videos">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="遛弯" data-title="雨天短途遛弯路线">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=800&q=70" alt="狗爹小姚视频雨天遛弯片段：狗狗穿着雨衣走在湿漉漉的石板路上，主人撑伞在旁" loading="lazy" width="800" height="500">
+            <span class="badge">遛弯</span><span class="duration">01:58</span>
+          </div>
+          <div class="card-body">
+            <h3>雨天短途遛弯路线</h3>
+            <p>雨天缩短距离、更换干燥路面，回家后的擦干顺序与脚垫检查一并展示。</p>
+            <div class="card-meta"><span>梅雨季 · 24℃</span><span>第 226 集</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-count="1104">♥ 点赞 <span class="num">1104</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="#videos">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="护理" data-title="秋冬洗澡与吹干流程">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518378188025-22bd89516ee2?auto=format&fit=crop&w=800&q=70" alt="狗爹小姚视频护理片段：浴室中狗狗站在防滑垫上接受温水冲洗，毛巾放在一旁" loading="lazy" width="800" height="500">
+            <span class="badge">护理</span><span class="duration">02:42</span>
+          </div>
+          <div class="card-body">
+            <h3>秋冬洗澡与吹干流程</h3>
+            <p>控制水温、避开耳道、吹干顺序与吹风机距离，都是这条视频反复强调的要点。</p>
+            <div class="card-meta"><span>冬季 · 12℃</span><span>第 203 集</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-count="842">♥ 点赞 <span class="num">842</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="#videos">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="互动" data-title="沙发上的午睡对话">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1477884213360-7e9d7dcc1e48?auto=format&fit=crop&w=800&q=70" alt="狗爹小姚视频互动片段：狗狗趴在旧沙发扶手边，半闭着眼听主人说话" loading="lazy" width="800" height="500">
+            <span class="badge">互动</span><span class="duration">01:36</span>
+          </div>
+          <div class="card-body">
+            <h3>沙发上的午睡对话</h3>
+            <p>没有训练内容的日常片段，记录狗狗听到熟悉声音时的耳朵与尾巴反应。</p>
+            <div class="card-meta"><span>夏季 · 29℃</span><span>第 249 集</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-count="1391">♥ 点赞 <span class="num">1391</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="#videos">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="训练" data-title="召回口令的三次练习">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=800&q=70" alt="狗爹小姚视频训练片段：草地小道上狗狗听到口令后转身跑向主人" loading="lazy" width="800" height="500">
+            <span class="badge">训练</span><span class="duration">02:08</span>
+          </div>
+          <div class="card-body">
+            <h3>召回口令的三次练习</h3>
+            <p>从近距离到中距离，三次回合同一口令的反馈差异，以及失败时的处理方式。</p>
+            <div class="card-meta"><span>春季 · 16℃</span><span>第 263 集</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-count="1023">♥ 点赞 <span class="num">1023</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="#videos">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="喂食" data-title="换粮过渡的七天记录">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?auto=format&fit=crop&w=800&q=70" alt="狗爹小姚视频喂食片段：两只碗中分别是旧粮与新粮，按比例混合后递到狗狗面前" loading="lazy" width="800" height="500">
+            <span class="badge">喂食</span><span class="duration">02:49</span>
+          </div>
+          <div class="card-body">
+            <h3>换粮过渡的七天记录</h3>
+            <p>新旧粮比例逐日调整，观察粪便状态与食欲变化，附每日记录表的使用方法。</p>
+            <div class="card-meta"><span>初夏 · 26℃</span><span>第 235 集</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-count="769">♥ 点赞 <span class="num">769</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="#videos">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="遛弯" data-title="公园闻嗅时间不加干预">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1601979031925-424e53b6caaa?auto=format&fit=crop&w=800&q=70" alt="狗爹小姚视频遛弯片段：狗狗在城市公园草坪边低头闻嗅，远处有散步行人" loading="lazy" width="800" height="500">
+            <span class="badge">遛弯</span><span class="duration">02:20</span>
+          </div>
+          <div class="card-body">
+            <h3>公园闻嗅时间不加干预</h3>
+            <p>完整保留狗狗自主探索的时间，讲述为什么闻嗅比快走更值得留出日程。</p>
+            <div class="card-meta"><span>秋季 · 19℃</span><span>第 254 集</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" data-count="1187">♥ 点赞 <span class="num">1187</span></button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="#videos">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+      <p id="noResult" class="empty-state" hidden>没有找到匹配的狗爹小姚视频，试试“喂食”“训练”或“遛弯”等标签。</p>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="section-head">
+      <h2>狗爹小姚视频近期动态</h2>
+      <p>更新说明、拍摄计划与栏目变动，按时间倒序排列。</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+        <h3>冬季护理系列进入收尾阶段</h3>
+        <p>洗澡、吹干、脚垫护理与冬季饮水量四集已完成拍摄，集中回答观众在评论区提出的水温与湿度问题，剪辑完成后将按每周两集节奏上线。</p>
+      </div>
+      <div class="timeline-item">
+        <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+        <h3>栏目新增“同一口令”对照片段</h3>
+        <p>为方便新手养狗家庭比对，狗爹小姚视频开始在同一集中并列展示训练前后两次表现，减少观众自行判断的难度，也让失败片段的参考价值得到保留。</p>
+      </div>
+      <div class="timeline-item">
+        <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+        <h3>合集页支持标签筛选与站内搜索</h3>
+        <p>视频合集区域上线标签筛选与关键词搜索，输入“喂食”“护理”“召回”等词即可定位到对应片段。搜索范围为标题与标签，结果实时更新。狗爹小姚视频同步优化了手机端导航的折叠方式，方便单手浏览。</p>
+      </div>
+      <div class="timeline-item">
+        <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+        <h3>秋季遛弯路线记录开启</h3>
+        <p>以公园、河堤与社区小路三种环境为样本，连续记录同一只狗在不同路面的行走节律与停驻频率，后续将整理成一份可对照的季节性参考。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="guide">
+    <div class="inner">
+      <div class="section-head">
+        <h2>从狗爹小姚视频里能学到的四件事</h2>
+        <p>把播放器里看到的动作，拆成可以在家里复现的步骤。</p>
+      </div>
+      <div class="guide-grid">
+        <article class="guide">
+          <span class="num">01</span>
+          <h3>把喂食变成稳定信号</h3>
+          <p>固定时间、固定位置与固定音量的敲碗声，是狗爹小姚视频里最早建立的习惯。稳定的进食信号能显著减少狗狗在饭前的焦躁与吠叫，也便于观察食量变化。</p>
+        </article>
+        <article class="guide">
+          <span class="num">02</span>
+          <h3>训练时间宁短勿长</h3>
+          <p>栏目中的训练片段普遍控制在十分钟以内，分两到三次完成。短时段、高频次的练习更容易留下正向记忆，狗狗在注意力下滑时主动结束，比勉强继续更有效果。</p>
+        </article>
+        <article class="guide">
+          <span class="num">03</span>
+          <h3>留出闻嗅的空白时间</h3>
+          <p>遛弯不只看走了多远。狗爹小姚视频常保留狗狗自主闻嗅的段落，因为探索过程本身就是消耗精力的方式，牵绳不必时时拉紧，速度也不必全程一致。</p>
+        </article>
+        <article class="guide">
+          <span class="num">04</span>
+          <h3>护理坚持固定顺序</h3>
+          <p>梳理、冲洗、擦干、检查脚垫四步顺序固定，狗狗会逐渐预判流程，抵触明显减少。狗爹小姚视频把这套顺序沿用多年，变化只在季节与水温上。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <h2>关于狗爹小姚视频的常见问答</h2>
+      <p>观众问得最多的问题，集中整理在这里。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>狗爹小姚视频为什么坚持固定机位拍摄？</summary>
+        <p>固定机位能让狗狗保持自然行为，也方便观众比较不同时间的画面差异。比如同一角度的食碗、同一张沙发、同一段步道，都成为长期记录的参照物，比起频繁变换镜头更容易看出成长变化。</p>
+      </details>
+      <details>
+        <summary>视频里为什么经常保留失败的训练片段？</summary>
+        <p>因为失败本身就是养狗日常的一部分。保留未完成的口令、迟缓的反应与分心的瞬间，能让观众理解训练并非一蹴而就，也更容易判断自己家里的情况是否与之相似。</p>
+      </details>
+      <details>
+        <summary>每条视频标注的季节和温度有什么用？</summary>
+        <p>温度直接影响狗狗的饮水量、活动时长与毛发状态。标注季节与环境温度后，观众可以对照自己所在地区的条件，挑选更接近的片段作为参考，避免照搬不适用的做法。</p>
+      </details>
+      <details>
+        <summary>可以按照自己的节奏回看旧视频吗？</summary>
+        <p>可以。合集区支持标签筛选与站内搜索，输入“喂食”“训练”“护理”等词即可定位。已看过的片段可以通过收藏按钮标记，便于下次直接找到，未登录状态下的收藏仅在当前页面有效。</p>
+      </details>
+      <details>
+        <summary>狗爹小姚视频是否适合养狗新手观看？</summary>
+        <p>适合。栏目刻意避免了专业术语堆砌，把每一步动作拆开展示，并说明这样做的原因。新手可以按喂食、训练、护理的顺序依次观看，逐步建立起对日常节奏的基本概念。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="chat">
+    <div class="inner">
+      <div class="section-head">
+        <h2>观众留言与观看反馈</h2>
+        <p>留下你对某一条狗爹小姚视频的看法，或分享你家里的相似经历。</p>
+      </div>
+      <div class="comments">
+        <form class="comment-form" id="commentForm">
+          <label for="cName" class="skip">你的称呼</label>
+          <input id="cName" type="text" placeholder="你的称呼（选填，默认“匿名观众”）" maxlength="20">
+          <label for="cText" class="skip">留言内容</label>
+          <textarea id="cText" placeholder="说说你最喜欢哪一集，或者你家的狗狗有什么相似的习惯……" maxlength="300" required></textarea>
+          <div>
+            <button class="btn btn-primary" type="submit">发布留言</button>
+          </div>
+        </form>
+        <div class="comment-list" id="commentList">
+          <div class="comment">
+            <span class="who">豆豆妈</span><span class="when">11-26</span>
+            <p>“召回口令的三次练习”那集看了两遍。我家狗子也是前两次好，第三次开始装听不见，原来不是只有我这样。</p>
+          </div>
+          <div class="comment">
+            <span class="who">河堤散步的人</span><span class="when">11-21</span>
+            <p>雨天遛弯那集特别实用，之前总觉得下雨天也得走完固定距离，现在会换成楼下绕一圈，回家擦干脚垫再检查一遍。</p>
+          </div>
+          <div class="comment">
+            <span class="who">阿念</span><span class="when">11-15</span>
+            <p>喜欢看沙发上午睡的那一段，没有训练，没有讲解，就是安安静静的日常。狗爹小姚视频里我最常回看的一集。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>狗爹小姚视频</h3>
+      <p>以连续镜头记录狗狗一年四季的真实生活，内容围绕喂食、训练、遛弯与护理四条主线展开，持续更新，欢迎常来看看。</p>
+      <p>栏目说明：本页演示站内视频合集与互动功能，所有片段均以家庭日常观察为出发点。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul class="footer-links">
+        <li><a href="#intro">关于栏目</a></li>
+        <li><a href="#videos">视频合集</a></li>
+        <li><a href="#news">动态更新</a></li>
+        <li><a href="#guide">养狗经验</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>观看提示</h3>
+      <ul class="footer-links">
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#chat">观众留言</a></li>
+        <li><a href="#top">回到顶部</a></li>
+        <li><a href="#videos">搜索视频</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 狗爹小姚视频 · 宠物日常记录栏目 · 本站内容以长期观察为出发点</div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 点赞、收藏、复制链接 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var num = like.querySelector('.num');
+      var count = parseInt(like.dataset.count, 10) || 0;
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        count = count - 1;
+        like.dataset.count = count;
+        num.textContent = count;
+        showToast('已取消点赞');
+      }else{
+        like.classList.add('liked');
+        count = count + 1;
+        like.dataset.count = count;
+        num.textContent = count;
+        showToast('感谢点赞，这集更有动力更新了');
+      }
+      return;
+    }
+
+    var save = e.target.closest('.save-btn');
+    if(save){
+      if(save.classList.contains('saved')){
+        save.classList.remove('saved');
+        save.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        save.classList.add('saved');
+        save.textContent = '★ 已收藏';
+        showToast('已加入收藏，下次可在本页继续查看');
+      }
+      return;
+    }
+
+    var copy = e.target.closest('.copy-btn');
+    if(copy){
+      var link = location.origin + location.pathname + copy.dataset.link;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('视频链接已复制');
+        }, function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      }else{
+        var tmp = document.createElement('textarea');
+        tmp.value = link;
+        document.body.appendChild(tmp);
+        tmp.select();
+        try{ document.execCommand('copy'); showToast('视频链接已复制'); }
+        catch(err){ showToast('复制失败，请手动复制地址'); }
+        document.body.removeChild(tmp);
+      }
+      return;
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('siteSearch');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === 'all') || card.dataset.tag === activeTag;
+      var title = (card.dataset.title || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var qOk = !q || title.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      if(tagOk && qOk){
+        card.hidden = false;
+        visible++;
+      }else{
+        card.hidden = true;
+      }
+    });
+    noResult.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('selected'); });
+      chip.classList.add('selected');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if((searchInput.value || '').trim()){
+      showToast('已按关键词筛选视频');
+    }else{
+      showToast('请输入关键词，如“喂食”“训练”');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.share){
+      navigator.share({title:'狗爹小姚视频', url:url}).catch(function(){});
+    }else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面地址已复制，可粘贴分享给朋友');
+      }, function(){
+        showToast('请复制地址栏链接分享给朋友');
+      });
+    }else{
+      showToast('请复制地址栏链接分享给朋友');
+    }
+  });
+
+  /* 留言发布 */
+  var form = document.getElementById('commentForm');
+  var list = document.getElementById('commentList');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var nameInput = document.getElementById('cName');
+    var textInput = document.getElementById('cText');
+    var text = textInput.value.trim();
+    if(!text){
+      showToast('请先写点什么再发布');
+      return;
+    }
+    var name = nameInput.value.trim() || '匿名观众';
+    var item = document.createElement('div');
+    item.className = 'comment';
+    var who = document.createElement('span');
+    who.className = 'who';
+    who.textContent = name;
+    var when = document.createElement('span');
+    when.className = 'when';
+    when.textContent = '刚刚';
+    var p = document.createElement('p');
+    p.textContent = text;
+    item.appendChild(who);
+    item.appendChild(when);
+    item.appendChild(p);
+    list.insertBefore(item, list.firstChild);
+    textInput.value = '';
+    showToast('留言已发布，感谢你的分享');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 500){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "狗爹小姚视频",
+  "url": "https://example.com/",
+  "description": "狗爹小姚视频官方站点，聚焦狗狗日常记录、训养经验与萌宠短片，观看狗爹小姚视频合集与最新更新。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "狗爹小姚视频"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "狗爹小姚视频为什么坚持固定机位拍摄？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "固定机位能让狗狗保持自然行为，也方便观众比较不同时间的画面差异，同一角度的食碗、沙发与步道成为长期记录的参照物。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "视频里为什么经常保留失败的训练片段？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "失败本身就是养狗日常的一部分，保留未完成的口令与迟缓反应，能帮助观众理解训练需要反复积累。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "每条视频标注的季节和温度有什么用？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "温度影响狗狗的饮水量、活动时长与毛发状态，标注后观众可对照本地条件挑选更接近的片段参考。"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
